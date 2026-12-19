@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102844">
+<title>SHRII — 花と祝福</title>
+<style>
+:root{--navy:#102844;--indigo:#203f72;--blue:#376da5;--mist:#e3edf4;--ivory:#f8f5ee;--gold:#c6a66b;--pink:#e9c9cd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--ivory);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}a{color:inherit}.serif{font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:30px;background:radial-gradient(ellipse at 50% 70%,#376da5 0%,#203f72 28%,#102844 72%)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.28;background:radial-gradient(circle at 20% 25%,#d9e8f3 0 1px,transparent 2px),radial-gradient(circle at 80% 40%,#d9e8f3 0 1px,transparent 2px);background-size:73px 83px,107px 91px;animation:drift 18s linear infinite}
+.hero-inner{position:relative;z-index:2;animation:rise 1.4s ease both}.eyebrow{letter-spacing:.32em;text-transform:uppercase;font:11px Arial,sans-serif;color:#c4d9ec}.hero h1{font-size:clamp(4rem,16vw,9rem);font-weight:400;letter-spacing:.12em;margin:.12em 0;color:#f8f5ee}.jp{font-size:clamp(1.1rem,4vw,1.7rem);letter-spacing:.3em;color:#d7e5f0}.sub{font:13px Arial,sans-serif;letter-spacing:.12em;color:#d4e2ee;margin:24px 0 34px}.enter{border:1px solid #d4c39c;background:transparent;color:#fff;padding:15px 30px;border-radius:40px;letter-spacing:.15em;font:11px Arial,sans-serif;cursor:pointer;transition:.3s}.enter:hover{background:#f8f5ee;color:var(--navy);transform:translateY(-3px)}
+.petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}.petal{position:absolute;width:10px;height:17px;background:#e9c9cd;border-radius:100% 0 100% 0;opacity:.65;animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-12vh) rotate(0)}to{transform:translateY(110vh) rotate(520deg)}}@keyframes drift{to{background-position:73px 83px,-107px 91px}}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+section{padding:100px max(7vw,22px);position:relative}.intro{text-align:center;background:var(--ivory);color:var(--navy)}.kicker{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--blue)}h2{font-size:clamp(2.2rem,6vw,4.5rem);font-weight:400;line-height:1.1;margin:18px 0}.intro p{font:15px/1.9 Arial,sans-serif;max-width:570px;margin:20px auto;color:#526477}
+.letter-wrap{background:linear-gradient(135deg,#dce8f0,#b9cee0);color:var(--navy);padding:8vw 6vw}.letter{max-width:760px;margin:auto;background:#f8f5ee;padding:clamp(28px,7vw,76px);box-shadow:0 22px 70px #10284433;position:relative}.letter:before{content:"";position:absolute;inset:12px;border:1px solid #c6a66b55;pointer-events:none}.letter h2{font-size:clamp(2rem,5vw,3.3rem)}.letter p{font:15px/2 Arial,sans-serif;white-space:pre-wrap;color:#344b63;position:relative}.photos{background:#102844}.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:950px;margin:45px auto 0}.photo-slot{min-height:320px;border:1px solid #ffffff35;background:linear-gradient(145deg,#294d76,#162e4d);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden}.photo-slot img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.photo-slot label{z-index:1;cursor:pointer;padding:18px;font:12px/1.8 Arial,sans-serif;color:#dce8f0}.photo-slot input{display:none}.notes{background:#e3edf4;color:var(--navy)}.notes-head{text-align:center}.note-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:40px auto}.note{background:#f8f5ee;padding:24px;min-height:145px;box-shadow:0 8px 25px #10284412}.note textarea{width:100%;min-height:95px;border:0;resize:vertical;background:transparent;color:#263d56;font:14px/1.7 Arial,sans-serif;outline:none}.note textarea::placeholder{color:#8998a7}.add{display:block;margin:10px auto 0;border:1px solid var(--blue);color:var(--navy);background:transparent;border-radius:30px;padding:13px 23px;cursor:pointer}.finale{text-align:center;min-height:75vh;display:grid;place-items:center;background:radial-gradient(ellipse at center,#294d76,#102844 68%)}.finale p{max-width:600px;margin:24px auto;font:14px/2 Arial,sans-serif;color:#d2dfeb}.footer{font:10px Arial,sans-serif;letter-spacing:.2em;color:#9eb5ca;margin-top:60px}.reveal{opacity:0;transform:translateY(25px);transition:opacity .9s ease,transform .9s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:650px){section{padding:76px 22px}.photo-grid{grid-template-columns:1fr}.photo-slot{min-height:260px}.letter{padding:34px 25px}.letter:before{inset:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+ <div class="petals" aria-hidden="true" id="petals"></div>
+ <div class="hero-inner">
+  <div class="eyebrow">A small celebration, made with care</div>
+  <h1>SHRII</h1><div class="jp">花と祝福</div>
+  <p class="sub">A little world made especially for you.</p>
+  <button class="enter" onclick="document.querySelector('#hello').scrollIntoView({behavior:'smooth'})">ENTER THE CELEBRATION&nbsp; ↓</button>
+ </div>
+</header>
+<section class="intro reveal" id="hello">
+ <div class="kicker">A day for you</div><h2>Today, the world<br>celebrates you.</h2>
+ <p>And somewhere between a thousand little moments, a little celebration was made just for you.</p>
+</section>
+<section class="letter-wrap">
+ <article class="letter reveal">
+  <div class="kicker">A birthday letter</div><h2>For Shrii,</h2>
+  <p>Happy Birthday Shrii 🙌✨✨🍜
+
+It has been 7 months since we met and you have been the most wonderful, amazing and the bestest friend I could ever ask for I don't have enough words to describe you are an ineffable friend and You have helped me in a lot of ways and I owe you a lot well I'd like to thank you for being such an wonderful person and yeah Happy Birthday again I hope all your problems go away all your dreams come true and you get all the happiness in this world hope you live a life you wanted to live it has been a crazy year to be honest and you have done amazing job well so will you in every year happy Birthday again hehe abhi cake do 🫶</p>
+ </article>
+</section>
+<section class="photos reveal">
+ <div class="kicker">Little moments, kept forever</div><h2>Two pieces of<br>our story.</h2>
+ <div class="photo-grid">
+  <div class="photo-slot"><img src="shrii-photo-1.jpg" alt="Shrii beneath the festive lights"></div>
+  <div class="photo-slot"><img src="shrii-photo-2.jpg" alt="A close-up birthday memory of Shrii"></div>
+ </div>
+</section>
+
+<section class="finale reveal">
+ <div><div class="kicker">With every good wish</div><h2>May your world<br>always be full of wonder.</h2><p>Here's to another year of adventures, laughter, unexpected happiness and countless beautiful memories.</p><div class="jp">お誕生日おめでとう</div><div class="footer">MADE WITH WARMTH · FOR SHRII</div></div>
+</section>
+<script>
+const petals=document.getElementById('petals');
+for(let i=0;i<22;i++){let p=document.createElement('i');p.className='petal';p.style.left=(Math.random()*100)+'%';p.style.animationDuration=(12+Math.random()*16)+'s';p.style.animationDelay=(-Math.random()*25)+'s';p.style.opacity=(.25+Math.random()*.5);petals.appendChild(p)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
